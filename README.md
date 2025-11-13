@@ -4,6 +4,13 @@
 
 Dumroo Admin AI is an intelligent administrative assistant that enables administrators to query student data using natural language. The system leverages Google's Gemini LLM through LangChain to transform plain-English questions into structured database queries, while enforcing role-based access control to ensure data security and compliance.
 
+# Architecture Diagram
+## Architecture Diagram
+
+Below is the high-level system architecture illustrating how Dumroo Admin AI processes natural-language queries, interacts with the LLM, enforces access control, and retrieves data:
+
+![Architecture Diagram](https://raw.githubusercontent.com/Ridh1234/Dumroo-ai-assignment/main/Architecture%20diagram.png)
+
 ## Key Features
 
 ### Natural Language Processing
