@@ -1,0 +1,151 @@
+student_id,name,grade,class,region,homework_submitted,homework_due_date,quiz_score,quiz_date,upcoming_quiz_title,upcoming_quiz_date
+S0001,Atharva Menon,8,A,East,True,2025-11-08,0,,Math Algebra,2025-12-06
+S0002,Aarush Gupta,10,C,East,True,2025-11-07,59,2025-10-28,World Wars,2025-11-29
+S0003,Ira Sinha,10,B,Central,False,2025-11-06,0,,Database Basics,2025-11-19
+S0004,Saanvi Patel,8,D,East,True,2025-11-04,0,,,
+S0005,Varun Jain,10,A,West,True,2025-11-06,98,2025-11-10,,
+S0006,Reyansh Sharma,7,B,North,True,2025-11-10,97,2025-10-24,Statistics Foundation,2025-11-30
+S0007,Sai Mehta,9,D,West,True,2025-11-12,94,2025-10-30,,
+S0008,Navya Mehta,6,B,West,True,2025-11-12,0,,,
+S0009,Reyansh Malhotra,9,B,South,True,2025-11-06,50,2025-11-06,Science Cells,2025-11-29
+S0010,Sai Pillai,6,C,South,False,2025-11-03,83,2025-11-07,Biology Ecosystems,2025-11-26
+S0011,Rohan Sharma,9,B,South,False,2025-11-02,91,2025-10-24,Economics Markets,2025-11-15
+S0012,Rudra Chowdhury,9,B,West,True,2025-11-03,46,2025-10-27,Civics Constitution,2025-11-30
+S0013,Anjali Jain,8,D,East,True,2025-11-04,88,2025-10-27,,
+S0014,Sakshi Verma,6,C,North,True,2025-11-07,91,2025-10-31,,
+S0015,Navya Joshi,10,B,Central,True,2025-11-11,60,2025-11-05,Biology Ecosystems,2025-11-13
+S0016,Reyansh Chopra,6,A,West,True,2025-11-06,0,,,
+S0017,Arjun Menon,7,C,East,True,2025-11-04,59,2025-10-25,,
+S0018,Aarush Patel,9,C,South,True,2025-11-06,59,2025-11-08,,
+S0019,Anaya Menon,9,A,South,False,2025-11-02,62,2025-11-02,Geometry Angles,2025-11-30
+S0020,Meera Kulkarni,7,C,South,True,2025-11-08,99,2025-10-26,Math Algebra,2025-11-29
+S0021,Myra Sinha,9,B,West,False,2025-11-04,93,2025-11-08,,
+S0022,Navya Malhotra,6,B,South,False,2025-11-02,62,2025-10-24,Physics Motion,2025-11-24
+S0023,Meera Kumar,7,B,Central,True,2025-11-07,97,2025-10-25,Calculus Intro,2025-12-05
+S0024,Kavya Singh,6,B,North,True,2025-11-05,85,2025-11-10,,
+S0025,Meera Singh,7,A,Central,True,2025-11-09,83,2025-11-02,AI Fundamentals,2025-12-03
+S0026,Priva Bhat,10,A,Central,True,2025-11-07,59,2025-10-28,,
+S0027,Aadhya Patel,7,C,North,True,2025-11-06,58,2025-10-27,,
+S0028,Krishna Pillai,9,C,North,True,2025-11-08,73,2025-11-01,Reading Comprehension,2025-11-25
+S0029,Anika Banerjee,10,D,West,True,2025-11-04,45,2025-10-26,,
+S0030,Ishaan Das,8,C,South,True,2025-11-11,52,2025-11-07,,
+S0031,Aarush Das,8,B,South,False,2025-11-08,47,2025-11-11,,
+S0032,Rahul Chowdhury,10,D,Central,True,2025-11-07,0,,Reading Comprehension,2025-12-04
+S0033,Sara Bhat,9,C,South,True,2025-11-07,84,2025-10-30,,
+S0034,Simran Sinha,6,A,Central,True,2025-11-06,58,2025-11-10,Geography Maps,2025-11-28
+S0035,Kavya Menon,8,B,East,True,2025-11-02,0,,,
+S0036,Aisha Banerjee,8,C,West,False,2025-11-12,67,2025-10-26,,
+S0037,Shreya Saxena,9,D,South,False,2025-11-12,79,2025-11-09,Web Development,2025-11-27
+S0038,Advik Joshi,7,A,East,True,2025-11-09,0,,,
+S0039,Krishna Kapoor,7,A,West,True,2025-11-02,69,2025-10-26,Trigonometry Basics,2025-12-06
+S0040,Sai Malhotra,10,C,North,True,2025-11-10,64,2025-10-29,Math Algebra,2025-12-05
+S0041,Saanvi Singh,6,C,East,True,2025-11-03,100,2025-11-07,Math Algebra,2025-11-17
+S0042,Ishaan Sharma,10,A,North,True,2025-11-08,73,2025-11-06,Essay Writing,2025-12-01
+S0043,Sara Jain,10,D,West,False,2025-11-12,70,2025-10-23,,
+S0044,Aisha Menon,6,B,East,False,2025-11-07,0,,,
+S0045,Kabir Khan,10,C,East,False,2025-11-06,94,2025-10-26,Astronomy Basics,2025-11-15
+S0046,Anaya Saxena,6,A,Central,True,2025-11-08,85,2025-10-31,,
+S0047,Anaya Nair,8,C,West,True,2025-11-04,0,,Statistics Foundation,2025-11-25
+S0048,Siddharth Patel,6,C,East,True,2025-11-03,93,2025-11-08,Economics Markets,2025-11-22
+S0049,Pari Reddy,7,D,South,True,2025-11-12,92,2025-11-07,,
+S0050,Kiara Malhotra,9,B,South,True,2025-11-04,86,2025-11-03,,
+S0051,Arnav Malhotra,10,C,East,True,2025-11-07,90,2025-11-04,Essay Writing,2025-11-20
+S0052,Arnav Jain,7,C,East,True,2025-11-07,0,,,
+S0053,Arjun Nair,7,C,South,False,2025-11-06,80,2025-11-03,Database Basics,2025-11-30
+S0054,Nisha Reddy,9,C,North,True,2025-11-03,49,2025-11-01,Computer Programming,2025-11-28
+S0055,Priva Das,7,C,West,True,2025-11-06,0,,,
+S0056,Navya Chopra,6,B,South,False,2025-11-05,51,2025-11-04,,
+S0057,Riya Verma,7,D,East,True,2025-11-05,84,2025-11-05,Poetry Interpretation,2025-11-23
+S0058,Kunal Pillai,10,B,South,True,2025-11-05,89,2025-10-23,,
+S0059,Dhruv Das,6,D,North,True,2025-11-06,90,2025-11-09,Geometry Angles,2025-11-21
+S0060,Pranav Joshi,9,C,West,False,2025-11-11,84,2025-10-28,Statistics Foundation,2025-11-19
+S0061,Rahul Saxena,7,C,South,False,2025-11-10,54,2025-10-28,,
+S0062,Anjali Desai,9,D,South,False,2025-11-10,0,,Poetry Interpretation,2025-11-22
+S0063,Sara Patel,6,A,Central,False,2025-11-05,94,2025-11-02,,
+S0064,Sara Mishra,8,A,East,True,2025-11-08,47,2025-10-25,Geography Maps,2025-11-26
+S0065,Pranav Kumar,6,A,Central,True,2025-11-10,0,,,
+S0066,Shreya Chopra,9,A,North,True,2025-11-07,49,2025-10-29,Poetry Interpretation,2025-12-04
+S0067,Ishita Reddy,6,A,North,True,2025-11-06,98,2025-11-01,Economics Markets,2025-12-05
+S0068,Vikram Joshi,7,A,West,False,2025-11-09,54,2025-10-26,,
+S0069,Priva Kumar,7,B,South,True,2025-11-11,83,2025-11-05,,
+S0070,Reyansh Pandey,8,B,Central,False,2025-11-08,71,2025-11-07,Calculus Intro,2025-11-19
+S0071,Simran Nair,7,B,Central,True,2025-11-06,50,2025-10-31,Geometry Angles,2025-11-21
+S0072,Sakshi Agarwal,8,A,North,True,2025-11-08,45,2025-11-07,Geography Maps,2025-11-22
+S0073,Riya Bhat,8,A,North,False,2025-11-12,79,2025-11-07,,
+S0074,Vihaan Pandey,9,B,Central,True,2025-11-08,83,2025-10-25,,
+S0075,Neha Pillai,9,C,North,True,2025-11-03,59,2025-10-31,,
+S0076,Rahul Banerjee,6,D,West,True,2025-11-03,97,2025-10-26,Geography Maps,2025-11-20
+S0077,Ishita Singh,7,B,Central,True,2025-11-03,69,2025-11-03,Biology Ecosystems,2025-12-07
+S0078,Ira Nair,9,B,South,False,2025-11-05,48,2025-10-27,Math Algebra,2025-11-27
+S0079,Atharva Sinha,9,C,South,True,2025-11-07,64,2025-11-05,Science Cells,2025-12-07
+S0080,Sai Kapoor,6,A,South,False,2025-11-11,85,2025-10-31,,
+S0081,Angel Joshi,7,A,West,True,2025-11-07,92,2025-10-29,History Empires,2025-12-01
+S0082,Aarush Pandey,7,B,West,False,2025-11-12,84,2025-10-28,Poetry Interpretation,2025-11-17
+S0083,Riya Gupta,7,D,North,False,2025-11-06,62,2025-11-02,Poetry Interpretation,2025-11-30
+S0084,Rudra Pillai,8,B,South,True,2025-11-07,51,2025-10-31,Web Development,2025-11-13
+S0085,Rahul Agarwal,6,D,Central,True,2025-11-12,70,2025-11-11,World Wars,2025-12-06
+S0086,Riya Malhotra,8,D,Central,False,2025-11-10,83,2025-11-11,Astronomy Basics,2025-11-13
+S0087,Kunal Chowdhury,10,B,South,False,2025-11-05,91,2025-11-08,,
+S0088,Aadhya Gupta,8,C,West,False,2025-11-05,89,2025-11-08,Computer Programming,2025-11-18
+S0089,Raj Agarwal,7,A,North,True,2025-11-10,71,2025-11-10,Data Structures,2025-11-13
+S0090,Arjun Chopra,8,D,Central,False,2025-11-12,95,2025-11-06,,
+S0091,Karan Saxena,9,A,East,False,2025-11-03,80,2025-10-27,Trigonometry Basics,2025-12-07
+S0092,Pranav Chowdhury,10,C,West,True,2025-11-02,46,2025-11-04,Astronomy Basics,2025-11-15
+S0093,Ishaan Saxena,10,B,West,True,2025-11-03,92,2025-11-06,Literature Analysis,2025-12-02
+S0094,Aditya Reddy,9,B,Central,True,2025-11-07,68,2025-11-10,,
+S0095,Vihaan Saxena,7,B,East,True,2025-11-12,69,2025-10-27,Biology Ecosystems,2025-12-07
+S0096,Myra Kapoor,8,A,North,True,2025-11-12,63,2025-11-02,,
+S0097,Arnav Chowdhury,8,A,West,True,2025-11-03,66,2025-10-28,Science Cells,2025-11-24
+S0098,Anaya Reddy,8,A,North,True,2025-11-12,47,2025-10-23,Chemistry Elements,2025-11-14
+S0099,Arjun Bhat,9,A,North,True,2025-11-09,51,2025-10-27,English Grammar,2025-11-15
+S0100,Advik Pillai,6,D,South,False,2025-11-06,0,,Biology Ecosystems,2025-11-27
+S0101,Kiara Mishra,9,C,South,False,2025-11-02,88,2025-10-26,Chemistry Elements,2025-12-06
+S0102,Myra Patel,10,B,Central,False,2025-11-11,0,,Biology Ecosystems,2025-11-26
+S0103,Reyansh Agarwal,6,C,Central,True,2025-11-11,73,2025-10-24,English Grammar,2025-11-27
+S0104,Ira Patel,9,C,West,True,2025-11-11,88,2025-11-08,,
+S0105,Kunal Khan,9,D,East,False,2025-11-09,58,2025-10-26,Biology Ecosystems,2025-11-15
+S0106,Priva Mehta,7,C,Central,False,2025-11-03,57,2025-10-24,,
+S0107,Vikram Gupta,10,A,West,False,2025-11-10,75,2025-10-26,,
+S0108,Amit Das,10,B,North,True,2025-11-09,83,2025-11-10,English Grammar,2025-12-07
+S0109,Aarav Sinha,9,B,North,False,2025-11-05,93,2025-10-29,Statistics Foundation,2025-12-06
+S0110,Reyansh Kulkarni,8,A,West,False,2025-11-02,72,2025-10-30,,
+S0111,Kavya Iyer,9,C,West,True,2025-11-04,61,2025-11-07,Reading Comprehension,2025-12-05
+S0112,Shaurya Jain,6,A,West,True,2025-11-07,97,2025-10-28,AI Fundamentals,2025-11-30
+S0113,Simran Saxena,9,C,South,False,2025-11-03,87,2025-11-08,,
+S0114,Anaya Agarwal,8,B,South,True,2025-11-05,52,2025-11-10,,
+S0115,Tanvi Malhotra,7,C,West,False,2025-11-10,0,,,
+S0116,Amit Desai,10,D,North,True,2025-11-02,72,2025-10-28,Geography Maps,2025-12-03
+S0117,Raj Chopra,8,C,West,True,2025-11-07,98,2025-10-30,Physics Motion,2025-12-01
+S0118,Neha Sinha,10,B,South,False,2025-11-06,0,,Economics Markets,2025-11-29
+S0119,Reyansh Menon,9,B,South,True,2025-11-08,60,2025-11-06,Computer Programming,2025-11-13
+S0120,Diya Sinha,9,C,West,False,2025-11-02,0,,,
+S0121,Aarav Gupta,8,A,East,False,2025-11-10,0,,, 
+S0122,Diya Patel,8,A,East,False,2025-11-10,72,2025-11-08,,
+S0123,Vihaan Sharma,8,A,East,False,2025-11-09,0,,, 
+S0124,Anaya Mehta,8,A,East,False,2025-11-11,65,2025-11-07,,
+S0125,Advait Iyer,8,A,East,False,2025-11-08,0,,, 
+S0126,Ishaan Nair,8,A,East,False,2025-11-09,58,2025-11-05,,
+S0127,Meera Rao,8,A,East,False,2025-11-07,0,,, 
+S0128,Reyansh Das,8,A,East,False,2025-11-10,70,2025-11-06,,
+S0129,Sara Khan,8,A,East,False,2025-11-09,0,,, 
+S0130,Arjun Singh,8,A,East,False,2025-11-08,62,2025-11-04,,
+S0131,Aarush Kapoor,8,A,East,True,2025-11-05,88,2025-11-08,,
+S0132,Navya Verma,8,A,East,True,2025-11-06,91,2025-11-09,,
+S0133,Kabir Malhotra,8,A,East,True,2025-11-04,77,2025-11-05,,
+S0134,Myra Joshi,8,A,East,True,2025-11-07,84,2025-11-06,,
+S0135,Shaurya Pillai,8,A,East,True,2025-11-05,73,2025-11-07,,
+S0136,Anika Desai,8,A,East,True,2025-11-05,95,2025-11-09,,
+S0137,Pari Menon,8,A,East,True,2025-11-06,68,2025-11-05,,
+S0138,Angel Jain,8,A,East,True,2025-11-07,82,2025-11-04,,
+S0139,Kiara Saxena,8,A,East,True,2025-11-08,76,2025-11-08,,
+S0140,Rohan Kulkarni,8,A,East,True,2025-11-06,89,2025-11-09,,
+S0141,Anjali Iyer,8,A,East,True,2025-11-06,0,,Math Algebra,2025-11-19
+S0142,Shreya Patel,8,A,East,True,2025-11-07,0,,Science Cells,2025-11-20
+S0143,Divya Gupta,8,A,East,True,2025-11-07,0,,History Empires,2025-11-21
+S0144,Sakshi Rao,8,A,East,True,2025-11-07,0,,Geography Maps,2025-11-22
+S0145,Tanvi Sharma,8,A,East,True,2025-11-07,0,,English Grammar,2025-11-23
+S0146,Ishita Nair,8,A,East,True,2025-11-07,0,,Statistics Foundation,2025-11-18
+S0147,Simran Das,8,A,East,True,2025-11-07,0,,Physics Motion,2025-11-20
+S0148,Karan Chopra,8,A,East,True,2025-11-07,0,,Chemistry Elements,2025-11-21
+S0149,Rahul Verma,8,A,East,True,2025-11-07,0,,Biology Ecosystems,2025-11-19
+S0150,Siddharth Singh,8,A,East,True,2025-11-07,0,,Computer Programming,2025-11-23
